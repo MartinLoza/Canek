@@ -26,6 +26,7 @@ knitr::opts_chunk$set(
 [![CRAN_Status_Badge](https://www.r-pkg.org/badges/version/Canek)](https://cran.r-project.org/package=Canek)
 [![CRAN Downloads](https://cranlogs.r-pkg.org/badges/Canek)](https://cran.r-project.org/package=Canek)
 [![CRAN Downloads](https://cranlogs.r-pkg.org/badges/grand-total/Canek)](https://cran.r-project.org/package=Canek)
+[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](https://anaconda.org/bioconda/r-canek)
 <!-- badges: end -->
 
 *Canek is an R package to correct batch effects from single-cell RNA-seq biological replicates*.
@@ -87,6 +88,12 @@ You can install the release version of Canek from [CRAN](https://CRAN.R-project.
 
 ```
 install.packages("Canek")
+```
+
+You can also install it with conda from [Bioconda](https://bioconda.github.io/):
+
+``` bash
+conda install -c conda-forge -c bioconda r-canek
 ```
 
 You can install the development version from [GitHub](https://github.com/) with:
